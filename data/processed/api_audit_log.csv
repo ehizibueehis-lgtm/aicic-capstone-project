@@ -1,0 +1,3 @@
+Timestamp,EventType,EntityID,Detail
+2026-11-26T14:57:35,FEE_REMINDER_QUEUED,STU-001,User=aicic_staff | Student=Chinedu Okafor | Prob=73.33% | Action=Hold / Revoke Lab Access — Immediate Payment Required
+2026-11-26T15:01:10,INVENTORY_AUDIT,2026-11-26,User=aicic_staff | Item=A4 Paper (Sheets) | Anomaly=True | Score=-0.0660
